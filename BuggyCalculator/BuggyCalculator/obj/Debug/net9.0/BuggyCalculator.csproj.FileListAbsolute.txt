@@ -1,0 +1,14 @@
+C:\Users\dexify\Desktop\BuggyCalculator\BuggyCalculator\bin\Debug\net9.0\BuggyCalculator.exe
+C:\Users\dexify\Desktop\BuggyCalculator\BuggyCalculator\bin\Debug\net9.0\BuggyCalculator.deps.json
+C:\Users\dexify\Desktop\BuggyCalculator\BuggyCalculator\bin\Debug\net9.0\BuggyCalculator.runtimeconfig.json
+C:\Users\dexify\Desktop\BuggyCalculator\BuggyCalculator\bin\Debug\net9.0\BuggyCalculator.dll
+C:\Users\dexify\Desktop\BuggyCalculator\BuggyCalculator\bin\Debug\net9.0\BuggyCalculator.pdb
+C:\Users\dexify\Desktop\BuggyCalculator\BuggyCalculator\obj\Debug\net9.0\BuggyCalculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dexify\Desktop\BuggyCalculator\BuggyCalculator\obj\Debug\net9.0\BuggyCalculator.AssemblyInfoInputs.cache
+C:\Users\dexify\Desktop\BuggyCalculator\BuggyCalculator\obj\Debug\net9.0\BuggyCalculator.AssemblyInfo.cs
+C:\Users\dexify\Desktop\BuggyCalculator\BuggyCalculator\obj\Debug\net9.0\BuggyCalculator.csproj.CoreCompileInputs.cache
+C:\Users\dexify\Desktop\BuggyCalculator\BuggyCalculator\obj\Debug\net9.0\BuggyCalculator.dll
+C:\Users\dexify\Desktop\BuggyCalculator\BuggyCalculator\obj\Debug\net9.0\refint\BuggyCalculator.dll
+C:\Users\dexify\Desktop\BuggyCalculator\BuggyCalculator\obj\Debug\net9.0\BuggyCalculator.pdb
+C:\Users\dexify\Desktop\BuggyCalculator\BuggyCalculator\obj\Debug\net9.0\BuggyCalculator.genruntimeconfig.cache
+C:\Users\dexify\Desktop\BuggyCalculator\BuggyCalculator\obj\Debug\net9.0\ref\BuggyCalculator.dll

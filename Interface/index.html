@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BuggyCalculator - Калькулятор с багами</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>BuggyCalculator</h1>
+            <div class="warning">Внимание! Калькулятор содержит баги</div>
+        </div>
+
+        <div class="calculator-body">
+            <div class="menu" id="menu">
+                <button class="menu-btn" data-operation="1">Сложение</button>
+                <button class="menu-btn" data-operation="2">Вычитание</button>
+                <button class="menu-btn" data-operation="3">Умножение</button>
+                <button class="menu-btn" data-operation="4">Деление</button>
+                <button class="menu-btn" data-operation="5">Возведение в степень</button>
+                <button class="menu-btn" data-operation="6">Квадратный корень</button>
+                <button class="menu-btn" data-operation="7">Процент от числа</button>
+                <button class="menu-btn" data-operation="8">Натуральный логарифм</button>
+                <button class="menu-btn" data-operation="9">Синус</button>
+                <button class="menu-btn" data-operation="10">Котангенс</button>
+                <button class="menu-btn exit" data-operation="0">Выход</button>
+            </div>
+
+            <div class="input-section" id="inputSection">
+                <div class="input-group" id="input1Group">
+                    <label for="input1">Первое число:</label>
+                    <input type="number" id="input1" step="any" value="0">
+                </div>
+                <div class="input-group" id="input2Group">
+                    <label for="input2">Второе число:</label>
+                    <input type="number" id="input2" step="any" value="0">
+                </div>
+            </div>
+
+            <div class="result-section">
+                <div class="result-label">Результат:</div>
+                <div class="result-value" id="result">0</div>
+            </div>
+
+            <div class="bug-notice" id="bugNotice">
+                <strong>Текущий баг</strong>
+                <span id="bugDescription">Выберите операцию</span>
+            </div>
+        </div>
+
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
